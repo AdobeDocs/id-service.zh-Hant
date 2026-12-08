@@ -29,11 +29,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 09ee359440c122702a6ce83708c98af3862c9cc9
 workflow-type: tm+mt
-source-wordcount: 727
+source-wordcount: '727'
 ht-degree: 39%
-
 ---
-
 # Adobe訪客ID服務規定 {#requirements-for-the-experience-cloud-id-service}
 
 請參閱本節，確定您使用的解決方案、服務及程式碼版本是訪客ID服務要求的正確版本。
@@ -50,9 +48,9 @@ ht-degree: 39%
 
 對於非標準或手動實作，您必須依照本指南所述的程式來設定訪客ID服務。 如同上述標準實作准則，若程式碼放置和載入錯誤，會建立不受支援的實作。
 
-## CX企業需求：IMS組織ID {#section-a02f537129a64ffbb690d5738d360c26}
+## CX Enterprise需求： IMS組織ID {#section-a02f537129a64ffbb690d5738d360c26}
 
-若要使用訪客ID服務，貴公司必須啟用CX Enterprise並擁有IMS組織ID。 如果您不確定貴公司的CX Enterprise狀態，且需要尋找您的IMS組織ID，請檢查下列清單。
+若要使用訪客ID服務，貴公司必須啟用CX Enterprise並擁有IMS組織ID。 如果您不確定公司的CX Enterprise狀態，且需要尋找您的IMS組織ID，請檢查下列清單。
 
 >[!IMPORTANT]
 >
@@ -72,7 +70,7 @@ ht-degree: 39%
   </tr> 
   <tr> 
    <td colname="col1"> <p> <b>不確定</b> </p> </td> 
-   <td colname="col2"> <p> 如果您不清楚公司的CX Enterprise狀態，但同事可使用Adobe ID登入<a href="https://experiencecloud.adobe.com" format="https" scope="external"> marketing.adobe.com</a>，請詢問負責管理Adobe帳戶的人員。 如果可以的話，表示您已啟用，管理員可以檢視您的IMS組織ID。 若要尋找IMS組織ID，請參閱<a href="https://experienceleague.adobe.com/docs/core-services/interface/experience-cloud.html?lang=zh-Hant" format="https" scope="external"> CX Enterprise Administration</a>中的「Administration Page」一節。 </p> </td> 
+   <td colname="col2"> <p> 如果您不清楚公司的CX Enterprise狀態，但同事可使用Adobe ID登入<a href="https://experiencecloud.adobe.com" format="https" scope="external"> marketing.adobe.com</a>，請詢問負責管理Adobe帳戶的人員。 如果可以的話，表示您已啟用，管理員可以檢視您的IMS組織ID。 若要尋找IMS組織ID，請參閱<a href="https://experienceleague.adobe.com/docs/core-services/interface/experience-cloud.html?lang=zh-Hant" format="https" scope="external"> CX Enterprise管理</a>中的「管理頁面」一節。 </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> <p> <b>未啟用</b> </p> </td> 
@@ -98,7 +96,7 @@ ht-degree: 39%
 <table id="table_8E773F76DBCB4797A0C117080CA8707C"> 
  <thead> 
   <tr> 
-   <th colname="col1" class="entry"> CX企業解決方案 </th> 
+   <th colname="col1" class="entry"> CX Enterprise解決方案 </th> 
    <th colname="col3" class="entry"> 程式碼程式庫 </th> 
    <th colname="col4" class="entry"> 版本需求 </th> 
   </tr> 
